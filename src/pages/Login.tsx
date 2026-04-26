@@ -9,7 +9,7 @@ export default function Login() {
   const [error, setError] = useState("")
 
   // DEFAULT LOGIN
-  const DEFAULT_EMAIL = "Swarna"
+  const DEFAULT_EMAIL = "Admin"
   const DEFAULT_PASSWORD = "1234"
 
   const handleLogin = (e: React.FormEvent) => {
